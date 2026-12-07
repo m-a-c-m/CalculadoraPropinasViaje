@@ -1,0 +1,37 @@
+@media print {
+  :global(body):has(.summary) *:not(:has(.summary), .summary, .summary *) {
+    display: none !important;
+  }
+
+  :global(body):has(.summary),
+  :global(body) :has(.summary),
+  .summary {
+    display: block !important;
+    position: static !important;
+    overflow: visible !important;
+    width: auto !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    border: 0 !important;
+    color: black !important;
+  }
+
+  .summary * {
+    color: black !important;
+  }
+
+  .summary button {
+    display: none !important;
+  }
+
+  .summary h3 {
+    break-after: avoid;
+  }
+
+  .summary dl > div {
+    break-inside: avoid;
+  }
+}
